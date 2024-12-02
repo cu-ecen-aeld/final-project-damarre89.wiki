@@ -47,4 +47,4 @@ Myself.
 Link to the schedule wiki page: https://github.com/users/damarre89/projects/1/
 
 # Video for final project
-[!Download here video](media/damarre89_final_project.MP4)
+[Download here the video](media/damarre89_final_project.MP4)
